@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hemuuu❤️🫴 — Priceless</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#f6f7fb;margin:0}
+.container{max-width:420px;margin:24px auto;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.08);overflow:hidden}
+.hero{padding:16px;text-align:center}
+.hero img{width:100%;border-radius:14px}
+.badge{display:inline-block;margin-top:8px;background:#ffe4ec;color:#b1003a;padding:6px 10px;border-radius:999px;font-weight:600}
+.content{padding:16px}
+h1{margin:8px 0 4px}
+.price{font-size:22px;font-weight:800}
+.desc{color:#444;margin:10px 0 16px}
+.cart{border-top:1px dashed #eee;padding:16px}
+.btn{display:block;width:100%;padding:14px;border-radius:12px;border:none;font-size:16px;font-weight:700;cursor:pointer}
+.add{background:#eef2ff}
+.place{background:#25D366;color:#fff;margin-top:10px}
+.footer{text-align:center;color:#777;font-size:12px;padding:10px}
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <img src="hemu.png" alt="Hemuuu❤️🫴"/>
+      <div class="badge">Limited Edition • One of One</div>
+    </div>
+    <div class="content">
+      <h1>Hemuuu❤️🫴</h1>
+      <div class="price">Price: <span>Priceless</span></div>
+      <p class="desc">Comes with Romance, unlimited Care, Inteligence, Personal Massager (¬‿¬), Love.</p>
+    </div>
+    <div class="cart">
+      <button class="btn add" onclick="add()">Add to Cart</button>
+      <button class="btn place" onclick="order()">Place Order</button>
+    </div>
+    <div class="footer">No returns. Lifetime warranty 💖</div>
+  </div>
+
+<script>
+function add(){
+  alert("Added to cart ❤️");
+}
+function order(){
+  const msg = encodeURIComponent("I just ordered Hemuuu ❤️🫴");
+  window.location.href = "https://wa.me/917982080801?text=" + msg;
+}
+</script>
+</body>
+</html>
